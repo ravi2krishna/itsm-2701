@@ -1,0 +1,75 @@
+Class - 1
+==========
+
+    -> Service Now 
+
+        -> Service Now Is An IT Ticketing Tool 
+
+    ->  Service Now Timeline 
+
+        -> 2004 Born As An ITSM Tool (2004 - 2012)
+
+            -> Founded By Fred Luddy 
+
+            -> Cloud Native Replacement For Legacy IT Ticketing Tools    
+
+                -> Application -> Data -> DataBases -> Servers -> DataCenters 
+
+            
+            -> Service Now Is A "Platform As A Service" Product 
+            That is Designed To Support IT Service Management 
+
+                -> https://miro.medium.com/v2/resize:fit:1400/1*VIzchB0D3t1awTzj3sfe1g.png
+
+                -> Incident Management
+
+                -> Problem Management
+
+                -> Change Management
+
+                -> Knowledge Management
+
+
+        -> 2013 - 2022 
+
+            -> Enterprise Management 
+
+                -> Enterprise Management System is an Integrated Software 
+                Category that connects core business functions like 
+                HR, Finance, Sales and Operations into a centralized 
+                Platform for Reporting and Decision Making 
+
+                -> ERP (Enterprise Resource Planning): Handles accounting, budgeting, 
+                procurement, manufacturing, and internal operations.
+
+                -> CRM (Customer Relationship Management): Tracks leads, sales pipelines, 
+                marketing touch points, and customer support.
+
+                -> SCM (Supply Chain Management): Covers sourcing, inventory, 
+                warehousing, logistics, and delivery.
+
+                -> HR & Project Portfolio Management : Manages payroll, talent, and 
+                strategic initiatives across teams.
+
+            -> From ITSM Expansion Started To Other Domains 
+
+                -> Customer Service Management (CSM)
+
+                -> Sourcing & Procurement Operations (SPO)
+
+                -> ServiceNow HR Service Delivery (HRSD)
+
+                -> ServiceNow Strategic Portfolio Management (SPM)
+
+                -> Field Service Management (FSM)
+
+                -> Fiance 
+
+                -> Legal / Compliance / Governance 
+
+                -> ERP On The Way 
+
+
+    -> As Of 2026 
+
+        -> Service Now Is An AI Control Tower For Business Reinvention. 
