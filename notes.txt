@@ -73,3 +73,100 @@ Class - 1
     -> As Of 2026 
 
         -> Service Now Is An AI Control Tower For Business Reinvention. 
+
+
+Class - 2
+==========
+
+        -> ServiceNow is running over 100 Billion Workflows Per Year.
+
+    -> Workflow = Work + Flow (Work Flowing) i.e 
+    How Work Moves From One Step To Another Step Until It's Finished.
+
+    -> Real Life Workflow - Ordering Food Online 
+
+        -> Open Food Delivery App 
+
+        -> Select Restaurant 
+
+        -> Choose Food From Menu 
+
+        -> Add To Cart 
+
+        -> Pay For Order 
+
+        -> Restaurant Receives Order 
+
+        -> Food Being Prepared 
+
+        -> Delivery Partner Picks Up Order 
+
+        -> Order Delivered 
+
+    
+    -> In Terms Of Business 
+
+        -> A Workflow Is The Path A Task Follows From 
+
+            -> Request -> Approval -> Action -> Completion 
+
+        
+    -> Real IT Support Workflow 
+
+        TCS - Real Company Example 
+
+        Employee Says - "My Laptop Is Not Working"
+
+    
+    -> Step 1: Employee Raises A Ticket 
+
+        My Laptop is not starting - Submitted Via IT Portals or Help desk Tool 
+
+    -> Step 2: Manager Approval 
+
+        Manager Reviews Request and Approves it (New Replacement / Repair)
+
+    -> Step 3: IT Team Receives Request 
+
+        Tickets Will Be Generated - Teams Will Be Notified 
+
+    -> Step 4: Technician Checks Issues 
+
+        Technician Visits and hands over Laptop 
+
+        Technician Diagnoses Hardware Faults 
+
+    -> Step 5: Laptop Is Repaired or Replaced 
+
+        Issue Fixed By Replacing RAM 
+
+        Replacement Device Provisioned From IT Inventory (Stockroom)
+
+    -> Step 6: Ticket Closed 
+
+        Employee Who Raised Ticket, Confirms Issue Resolved 
+
+        IT Team Closes Ticket & Satisfaction Survey Sent 
+
+
+    
+    
+    -> ServiceNow Technology Stack 
+
+        -> ServiceNow is a platform-as-a-service that is designed to support 
+        IT service management and help desk functionality with automated workflows.
+
+        -> NOTE: https://drive.google.com/file/d/1qOe1bYXTcTHm6fK_CdCgJMXJNULjoJtq/view?usp=sharing   
+
+        -> ServiceNow fee model was based on a cost per user (seat) per month, 
+        with that cost ranging down from US$100.
+
+            -> MyKartHyd - One Seat 
+
+            -> MyFoodHyd - One Seat 
+
+            -> NOTE: In Our Practice Sessions / LAB 
+            We Would Use Free PDI Given From ServiceNow - One Free Seat 
+
+        
+        -> NOTE: The Free Seat / PDI Gives All the Capabilities We Need For ITSM OOB.
