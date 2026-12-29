@@ -170,3 +170,249 @@ Class - 2
 
         
         -> NOTE: The Free Seat / PDI Gives All the Capabilities We Need For ITSM OOB.
+
+
+
+Class - 3
+==========
+
+    -> ServiceNow Technology Stack 
+
+        -> ServiceNow is a platform-as-a-service that is designed to support 
+        IT service management and help desk functionality with automated workflows.
+
+        -> NOTE: https://drive.google.com/file/d/1qOe1bYXTcTHm6fK_CdCgJMXJNULjoJtq/view?usp=sharing   
+
+        -> ServiceNow fee model was based on a cost per user (seat) per month, 
+        with that cost ranging down from US$100.
+
+            -> MyKartHyd - One Seat 
+
+            -> MyFoodHyd - One Seat 
+
+            -> NOTE: In Our Practice Sessions / LAB 
+            We Would Use Free PDI Given From ServiceNow - One Free Seat 
+
+        
+        -> NOTE: The Free Seat / PDI Gives All the Capabilities We Need For ITSM OOB.
+
+    
+    -> platform-as-a-service 
+
+        -> Platform as a service (PaaS) or application platform as a service (aPaaS) 
+        is a cloud computing service model.
+
+        -> https://en.wikipedia.org/wiki/Platform_as_a_service
+
+        -> platform-based service is a" cloud computing service model" where 
+        users provision, instantiate, run and manage a modular bundle of a 
+        computing platform and applications, "without the complexity" of 
+        building and maintaining the infrastructure associated with 
+        developing and launching application(s), and to allow developers 
+        to create, develop, and package such software bundles.
+
+    
+    -> Cloud Computing 
+
+        -> Cloud Computing Offers 
+
+            -> Infrastructure As A Service (IAAS)
+            
+            -> Platform As A Service (PAAS) - ServiceNow 
+
+            -> Software As A Service (SAAS)
+
+
+        -> Infrastructure As A Service (IAAS) 
+
+                      Application
+
+                    Runtime / Libs 
+
+                    Operating System
+
+                      Virtualization
+
+                        Hardware
+
+            -> NOTE: Vendor Manages - Hardware & Virtualization
+
+            -> NOTE: You Manage - Operating System - Runtime / Libs  & Application 
+
+            -> AWS / AZURE / GCP / Dell / Intel / VM Ware / etc 
+
+
+        -> Platform As A Service (PAAS) 
+
+                      Application
+
+                    Runtime / Libs 
+
+                    Operating System
+
+                      Virtualization
+
+                        Hardware
+
+            -> NOTE: Vendor Manages - Hardware - Virtualization - Operating System & Runtime / Libs
+
+            -> NOTE: You Manage - Application
+
+            -> From ServiceNow Context 
+
+                -> You Simply Open Browser & Login To ServiceNow Platform 
+
+                -> Use Out Of The Box applications 
+
+                -> Build Your Own Applications (Based On Custom Requirements)
+
+                -> No Need To Manage 
+
+                    -> Servers 
+
+                    -> Operating Systems 
+
+                    -> Databases 
+
+                    -> Patching - Upgrades 
+
+                
+        -> Software As A Service (SAAS) 
+
+                      Application
+
+                    Runtime / Libs 
+
+                    Operating System
+
+                      Virtualization
+
+                        Hardware
+
+            -> NOTE: Vendor Manages - Hardware - Virtualization - Operating System - Runtime / Libs & Application
+
+            -> NOTE: You Manage - Nothing 
+
+            -> Office 365 - Google Suite Of Applications
+
+
+Class - 4
+==========
+
+    -> ServiceNow Technology Stack 
+
+        -> Infrastructure / OS: Service Now Private Cloud / Linux 
+
+        -> Core Engine: Java 
+
+        -> Application Server: Apache Tomcat 
+
+        -> Database: RaptorDB (Postgres) [Earlier MariaDB]
+
+        -> Frontend / UI: HTML5 - CSS - Bootstrap 
+
+        -> Scripting / Development: Javascript 
+
+        -> Integrations: REST and SOAP API's 
+
+    
+    -> To Get Started With ServiceNow, We Need ServiceNow Instance. 
+
+    -> What Is An Instance - Cloud     
+
+        -> An instance in cloud computing is a virtual server (virtual machine) 
+        running on a cloud provider's physical infrastructure, 
+        acting as a dedicated resource for running applications, databases, or websites.
+        (ec2-54-204-39-100.compute-1.amazonaws.com)
+
+    
+    -> What Is An Instance - ServiceNow
+
+        -> A ServiceNow Instance is a single-tenant copy of the ServiceNow platform 
+        hosted in the cloud, accessible via a unique web address 
+        (typically https://<instancename>.service-now.com)
+
+        -> When You Are Accessing ServiceNow, you are Accessing an 
+        Instance Of The Platform. 
+
+        -> An Organization Can have Multiple Instances 
+
+            -> Development Instance - New Features Development 
+
+            -> Test Instance - Test Features Developed (QA - Check Passed)
+
+            -> Production Instance - Live Data (Customers)
+
+
+    -> Creating ServiceNow Instance 
+
+        -> To Access The ServiceNow Platform, We Need An Instance i.e called 
+        Personal Development Instance (PDI) 
+
+        -> A ServiceNow Personal Developer Instance (PDI) is a free, fully featured 
+        sandbox environment where you can build, test, and experiment with platform 
+        features. You can request and manage your complimentary cloud instance directly 
+        through the ServiceNow Developer Site.
+
+            -> https://developer.servicenow.com/
+
+        -> Signup for Service Now Account 
+
+        -> https://signon.servicenow.com/x_snc_sso_auth.do?pageId=login
+
+            -> Get Service Now Account and Create 
+
+            -> Login With User email & Password 
+
+
+Class - 5
+==========
+
+    -> Once You Land In Developer Portal
+
+        -> The Many Way To Interact With ServiceNow is using these three primary components 
+
+            -> UI / Navigation Components
+
+                -> Banner Frame 
+
+                -> Content Frame 
+
+                -> Application Navigator 
+
+
+        -> Banner Frame 
+
+            -> It's also called Navigation Bar / Navigation Header 
+
+            -> Banner Frame is Fixed On Top and it has Multiple Options 
+
+                -> Logo, All, Favorites, workspaces etc 
+
+            -> We Have All Section, which is Application Navigator 
+
+                -> It Consists of Applications and Modules 
+
+                    -> Top Level Things Are Applications 
+
+                    -> Within The Applications, We Have Modules
+                    Within One Application we can have Multiple Modules  
+
+            -> We Have Favorites. which is like bookmarks in Browser
+
+                -> If you want to quickly access something, you can put it under Favorites 
+
+            -> We Have History, keeps track of Recently visited locations/pages in servicenow
+
+            -> We Have Workspaces, which provides access to persona based work designed for 
+            specific users and their job responsibilities, like cmdb workspace, asset workspace etc 
+
+            -> We Have Admin entry, gives access to administration related functionality, 
+
+            -> We Have Instance Selector, represents current service now context, from here 
+            also you can add to Favorites
+
+            -> We Have Global Search, where users can search for information rather than manually
+            navigating through menus. 
+
+            
