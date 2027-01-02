@@ -416,3 +416,116 @@ Class - 5
             navigating through menus. 
 
             
+Class - 6
+==========
+
+    -> We Have Context(Globe), it provides access to Application Development 
+
+    -> Application Scope: Global 
+
+        -> This Means You Are Currently Working In Global Application Scope 
+
+    
+    -> Sidebar discussions
+
+        -> This Allows the users to have discussions with other users, often in the context 
+        of task based records, such as Incidents, Problems etc 
+
+    
+    -> Usage Analytics 
+
+        -> It Provides Analytics, about the current page/user experience, such as 
+        page Usage and views. 
+
+    
+    -> Help Center 
+
+        -> It Provides Access To ServiceNow Help/Support Resources.
+        For Accessing Documentation.
+
+    
+    -> Notifications 
+
+        -> The Bell Icon Indicates Notifications, Users Can see Notifications Relevant to them.
+
+            -> Assigned Work 
+            -> Approval 
+            -> System Notifications
+            -> etc 
+
+    
+    -> User Profile 
+
+        -> Impersonate User 
+
+            -> Impersonating allows admin to Impersonate others users in the platform, 
+            User called Abel Tutor is an IT Asset Manager, so admin wants to see how his
+            dashboard looks like, admin will Impersonate Abel Tutor.
+
+        -> Elevate Role 
+
+            -> In ServiceNow, elevating role means temporarily activating high level security 
+            permissions(such as security_admin) for the duration of your current user session.
+
+            -> This Feature Helps In Access Controls. 
+
+
+    
+    
+    -> Data In ServiceNow
+
+        -> What Is Data ?
+            
+            -> Data is information that can be stored and used.
+                
+            Examples:
+                A person’s name ("Asha Kumar").
+                A phone number ( +91 98765 43210 ).
+                An address ("Bangalore, India").
+                An incident number ( INC0010001 )
+
+        
+        -> What Is a Database ?
+
+            -> A database is a digital storage system that organizes data 
+            so we can search, update, and analyze it easily.
+
+            -> Relational (SQL) – Stores data in tables (rows and columns).
+
+        -> What Is a Table ? 
+
+            -> Think of a Table as a spreadsheet in Google Sheets or Excel.
+            
+            Each row = one record (a specific item)
+            Each column = one field (a specific piece of information about that item)
+            Each cell = the value of one field for one record.
+
+        
+        -> In ServiceNow:
+            
+            -> A Record is a row (for example, a single Incident).
+            -> A Field is a column (for example, Short description, State).
+            -> The Incident Table ( incident ) stores all incident records.
+            
+            -> There are 6,000+ tables in a base ServiceNow instance.
+
+        -> What is sys_id ? 
+
+            -> In a system with millions of records, ServiceNow needs a way 
+            to uniquely identify each record.
+
+            -> Every record in every table has a unique 32-character ID called sys_id
+
+            -> It is generated automatically when the record is first created.
+
+            -> It acts as the record’s "fingerprint "or true internal name.
+
+    
+        -> Types of Tables: 
+        
+            -> Base
+            
+            -> Extended
+            
+            -> Custom
+
